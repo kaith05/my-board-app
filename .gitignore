@@ -1,0 +1,24 @@
+# 🤫 パスワードや環境設定ファイルをGitに入れない
+.env
+
+# 🐍 Pythonが自動生成するキャッシュファイルを除外
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 🐋 Dockerや環境特有のファイル
+.dockerfw/
+.phpunit.result.cache
+
+# 📂 OSが勝手に作るゴミファイル
+.DS_Store
+Thumbs.db
+
+# 📸 アップロードされたメディア画像（本番環境に持って行かない場合）
+media/
